@@ -7,6 +7,18 @@ bloecke:
   titel: Jeder Euro kommt 1 : 1 an
   text: 'Wir versprechen euch: Jeder Euro kommt bei den Kindern vor Ort an. Bereits mit 1,50 Euro kann ein Kind beispielsweise eine ganze Woche in der Schule essen. Wir und die Kinder freuen uns wirklich über jeden Euro.'
 - type: abschnitt
+  notiz: ▸ STEUERLICH ABSETZBAR
+  element: section
+  klasse: taxband-sec
+  wrap_klasse: wrap
+- type: html
+  notiz: Steuerlich absetzbar (prominent)
+  html: |-
+    <div class="taxband">
+    <div class="taxband-icon">✓</div>
+    <div><strong>Deine Spende ist steuerlich absetzbar.</strong> One for One e.V. ist als gemeinnützig anerkannt – du kannst deine Spende in voller Höhe als Sonderausgabe von der Steuer absetzen. Auf Wunsch stellen wir dir eine Zuwendungsbestätigung (Spendenbescheinigung) aus; bis 300&nbsp;€ genügt dem Finanzamt bereits dein Kontoauszug.</div>
+    </div>
+- type: abschnitt
   notiz: ▸ ZWEI WEGE ZU HELFEN
   element: section
   wrap_klasse: wrap

@@ -519,3 +519,10 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visibl
 .giro{display:flex;gap:16px;align-items:center;margin:12px 0 0}
 .giro img{width:128px;height:128px;flex:0 0 128px;border-radius:10px;border:1px solid var(--sand);background:#fff}
 .giro p{font-size:14px!important;margin:0!important;color:rgba(24,26,23,.7)}
+
+/* ---- Steuerlich-absetzbar-Band (Spendenseite) ---- */
+.taxband-sec{padding:34px 0 0}
+.taxband{display:flex;gap:16px;align-items:flex-start;background:var(--green-tint);border:1px solid var(--sand);border-left:4px solid var(--green);border-radius:14px;padding:18px 22px}
+.taxband-icon{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;line-height:1}
+.taxband div:last-child{font-size:15.5px;line-height:1.55}
+.taxband strong{color:var(--green-deep)}

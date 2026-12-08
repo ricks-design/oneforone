@@ -1,1 +1,1 @@
-<div class="imgrow lbgroup">{% for i in b.bilder %}<figure><img src="{{ i.bild | bild }}" alt="{{ i.alt }}" loading="lazy">{% if i.unterschrift %}<figcaption>{{ i.unterschrift }}</figcaption>{% endif %}</figure>{% endfor %}</div>
+<div class="imgrow lbgroup">{% for i in b.bilder %}<figure><img{% if i.hoch %} class="hoch"{% endif %} src="{{ i.bild | bild }}" alt="{{ i.alt }}" loading="lazy">{% if i.unterschrift %}<figcaption>{{ i.unterschrift }}</figcaption>{% endif %}</figure>{% endfor %}</div>

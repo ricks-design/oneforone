@@ -39,9 +39,31 @@ bloecke:
   - jahr: '2026'
     wert: 237
 - type: abschnitt
+  notiz: ▸ WIRKUNGSRECHNER
+  element: section
+  klasse: calc
+  stil: padding:48px 0
+  wrap_klasse: wrap
+  eyebrow: Wirkungsrechner
+- type: text
+  notiz: Was deine Spende konkret bewegt
+  inhalt: <h2>Was deine Spende konkret bewegt</h2>
+- type: wirkungsrechner
+  notiz: Schieberegler mit Beispielen
+  startwert: 25
+  schnellwahl:
+  - 10
+  - 25
+  - 65
+  - 100
+  button_text: Jetzt spenden
+  button_link: spenden.html
+  hinweis: Beispielwerte auf Basis unserer realen Kosten vor Ort. Die Kosten variieren je nach Schule.
+- type: abschnitt
   notiz: ▸ TRANSPARENZ
   element: section
   klasse: one2one
+  stil: padding:48px 0
   wrap_klasse: wrap
   eyebrow: Transparenz
 - type: html
@@ -129,10 +151,10 @@ bloecke:
   - schluessel: naehprojekt
     titel: Nähprojekt
     text: Maureen und Linet nähen im Raum neben der Bücherei in Korogocho.
-    bild: bilder/naehen-maureen-tasche.jpg
+    bild: bilder/naehen-maureen-maschine.jpg
     alt: Nähprojekt
     popup:
-      bild: bilder/naehen-maureen-tasche.jpg
+      bild: bilder/naehen-maureen-maschine.jpg
       titel: Nähprojekt
       text: <p>In einem Raum direkt neben der Bücherei in Korogocho nähen Maureen und Linet – das Nähen beigebracht hat den beiden Marion.</p><p>Heute arbeiten sie eigenständig und schaffen sich damit ein eigenes Einkommen.</p><div class="m-fact">Im künftigen Community Center bekommt das Nähprojekt einen eigenen, größeren Raum.</div>
       link: projekte.html#naehprojekt
@@ -149,26 +171,6 @@ bloecke:
       link: projekte.html#hausaufgaben
       linktext: Mehr erfahren
 - type: abschnitt
-  notiz: ▸ WIRKUNGSRECHNER
-  element: section
-  klasse: calc
-  wrap_klasse: wrap
-  eyebrow: Wirkungsrechner
-- type: text
-  notiz: Was deine Spende konkret bewegt
-  inhalt: <h2>Was deine Spende konkret bewegt</h2>
-- type: wirkungsrechner
-  notiz: Schieberegler mit Beispielen
-  startwert: 25
-  schnellwahl:
-  - 10
-  - 25
-  - 65
-  - 100
-  button_text: Jetzt spenden
-  button_link: spenden.html
-  hinweis: Beispielwerte auf Basis unserer realen Kosten vor Ort. Die Kosten variieren je nach Schule.
-- type: abschnitt
   notiz: ▸ DIE KINDER & IHRE FAMILIEN
   element: section
   anker: kinder
@@ -182,9 +184,9 @@ bloecke:
   html: |-
     <p class="lead">Bei unseren Besuchen in Kenia dürfen wir tief in das Leben vieler Familien eintauchen.</p>
     <div class="story-grid">
-    <div class="story"><p class="q">Raphael und seine Frau haben alle fünf Enkelkinder bei sich aufgenommen – ohne zu zögern. Sein Haus hat er mit eigenen Händen gebaut.</p><div class="who">Familie Ouma</div><div class="role">Schulgebühren für alle fünf Kinder</div></div>
-    <div class="story"><p class="q">Caroline zieht vier Kinder allein groß – mit dem geringen Lohn aus dem Verkauf von Samosas und Wäschewaschen. Ihre älteste Tochter hat gerade die weiterführende Schule abgeschlossen.</p><div class="who">Caroline Atieno</div><div class="role">Frauenpower in Korogocho</div></div>
-    <div class="story"><p class="q">Vickstone hat im Examen so gut abgeschnitten, dass er ein Regierungsstipendium erhielt – unser erster Stipendiat besucht nun ein sehr gutes Internat in Nairobi.</p><div class="who">Vickstone</div><div class="role">Erster One-for-One-Stipendiat</div></div>
+    <a class="story" href="kinder.html#ouma"><p class="q">Raphael und seine Frau haben alle fünf Enkelkinder bei sich aufgenommen – ohne zu zögern. Sein Haus hat er mit eigenen Händen gebaut.</p><div class="who">Familie Ouma</div><div class="role">Schulgebühren für alle fünf Kinder</div></a>
+    <a class="story" href="kinder.html"><p class="q">Caroline zieht vier Kinder allein groß – mit dem geringen Lohn aus dem Verkauf von Samosas und Wäschewaschen. Ihre älteste Tochter hat gerade die weiterführende Schule abgeschlossen.</p><div class="who">Caroline Atieno</div><div class="role">Frauenpower in Korogocho</div></a>
+    <a class="story" href="kinder.html#vickstone"><p class="q">Vickstone hat im Examen so gut abgeschnitten, dass er ein Regierungsstipendium erhielt – unser erster Stipendiat besucht nun ein sehr gutes Internat in Nairobi.</p><div class="who">Vickstone</div><div class="role">Erster One-for-One-Stipendiat</div></a>
     </div>
     <div style="margin-top:32px"><a class="btn-solid" href="kinder.html">Alle Geschichten lesen</a></div>
 - type: abschnitt

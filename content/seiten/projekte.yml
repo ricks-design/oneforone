@@ -207,11 +207,13 @@ bloecke:
     alt: Hände bügeln einen gemusterten Stoffstreifen
     unterschrift: Vor dem Nähen wird der Stoff gebügelt.
   - bild: bilder/naehen-tasche-4one.jpg
-    alt: Lächelnde Frau im 4one-Shirt mit einer fertigen Stofftasche
-    unterschrift: Fertige Taschen aus den Werkstätten in Korogocho.
+    alt: Maureen mit einer fertigen Stofftasche
+    unterschrift: Maureen mit einer fertigen Tasche.
+    hoch: true
   - bild: bilder/naehen-tasche-alltag.jpg
-    alt: Kind trägt eine gemusterte Stofftasche vor dem Community Center
-    unterschrift: Die Taschen im Alltag.
+    alt: Linet mit einem Kind, das eine gemusterte Stofftasche trägt
+    unterschrift: Linet – die Taschen im Alltag.
+    hoch: true
 - type: abschnitt
   notiz: ▸ HAUSAUFGABENBETREUUNG
   element: section

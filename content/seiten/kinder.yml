@@ -115,12 +115,15 @@ bloecke:
   - bild: bilder/vickstone-portrait.jpg
     alt: Vickstone
     unterschrift: Vickstone – unser erster Stipendiat.
+    hoch: true
   - bild: bilder/vickstone-familie.jpg
     alt: Vickstone mit seiner Mutter und seinen Brüdern
     unterschrift: Vickstone (hinten) mit seiner Mutter und seinen Brüdern.
+    hoch: true
   - bild: bilder/mama-vickstone.jpg
     alt: Vickstones Mutter
     unterschrift: Vickstones Mutter.
+    hoch: true
 - type: cta
   notiz: Begleite ein Kind durch seine Schulzeit.
   titel: Begleite ein Kind durch seine Schulzeit.

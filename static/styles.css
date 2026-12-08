@@ -519,3 +519,12 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visibl
 .giro{display:flex;gap:16px;align-items:center;margin:12px 0 0}
 .giro img{width:128px;height:128px;flex:0 0 128px;border-radius:10px;border:1px solid var(--sand);background:#fff}
 .giro p{font-size:14px!important;margin:0!important;color:rgba(24,26,23,.7)}
+
+/* Bildzuschnitt: Köpfe nicht abschneiden; Hochformat-Option */
+.imgrow img{object-position:50% 30%}
+.imgrow img.hoch{aspect-ratio:3/4;object-position:50% 22%}
+.kidcard .kthumb img{object-position:50% 22%}
+.tile .thumb img{object-position:50% 32%}
+/* Anklickbare Geschichten auf der Startseite */
+a.story{display:block;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+a.story:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(24,26,23,.12)}

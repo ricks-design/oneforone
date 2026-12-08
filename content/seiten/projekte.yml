@@ -1,5 +1,5 @@
 seitentitel: Projekte | One for One
-beschreibung: Schulbildung, zwei Büchereien, Porridge, Nähprojekt und Hausaufgabenbetreuung in Korogocho und Mathare.
+beschreibung: Schulbildung, zwei Büchereien, Porridge, Nähprojekt, Hausaufgabenbetreuung und monatliche Cleaning-Ups in Korogocho und Mathare.
 bloecke:
 - type: seitenkopf
   notiz: Unsere Projekte
@@ -24,6 +24,7 @@ bloecke:
     <a href="#porridge"><b>Porridge-Programm</b><span>Jeden Samstag eine warme Mahlzeit für 150–250 Kinder.</span><span class="arrow">Mehr →</span></a>
     <a href="#naehprojekt"><b>Nähprojekt</b><span>Maureen und Linet schaffen sich ein eigenes Einkommen.</span><span class="arrow">Mehr →</span></a>
     <a href="#hausaufgaben"><b>Hausaufgabenbetreuung</b><span>Unterstützung beim Lernen von Menschen aus der Nachbarschaft.</span><span class="arrow">Mehr →</span></a>
+    <a href="#cleanup"><b>Cleaning Up</b><span>Einmal im Monat räumen alle gemeinsam die Straße vor der Bücherei auf.</span><span class="arrow">Mehr →</span></a>
     <a href="community-center.html"><b>Community Center</b><span>Auf 400 m² entsteht ein Zentrum für die ganze Community.</span><span class="arrow">Mehr →</span></a>
     </div>
 - type: abschnitt
@@ -80,11 +81,21 @@ bloecke:
   - bild: bilder/bib-ko-spiel.jpg
     alt: Teddy spielt mit Kindern ein Brettspiel
     unterschrift: Zwischendurch bleibt Zeit zum Spielen.
+- type: bild_gross
+  notiz: Gemeinschaftsbild auf dem Dach in Korogocho
+  bild: bilder/bib-ko-dach-gruppe.jpg
+  alt: Große Gruppe Kinder und Jugendliche winkt auf dem Dach der Bücherei in Korogocho
+  unterschrift: Gemeinsam auf dem Dach der Bücherei in Korogocho.
 - type: text
   notiz: Mittlerweile gibt es eine Auswahl an Büchern…
   inhalt: |-
     <p>Mittlerweile gibt es eine Auswahl an Büchern – vor allem Schulbücher, die zu teuer sind, als dass die Familien oder die Schulen in den Slums sie vorrätig haben können. Dazu kommen Märchenbücher, einfache Romane und gespendete Second-Hand-Spiele aus Deutschland. Die Bücherei wurde vom ersten Tag an mit großer Begeisterung angenommen: Die Kinder kommen zahlreich nach der Schule, und einige Schulen nutzen den Raum abwechselnd am Vormittag für ihren Unterricht. Am Wochenende kocht das Team Porridge für die Kinder, die die Bücherei besuchen – so ist auch am Wochenende mindestens eine Mahlzeit gesichert.</p>
     <p>Am Ostermontag 2026 folgte die zweite Bücherei in Mathare – eingeweiht mit einem kenianischen Eröffnungstag voller Tanz und Musik und einem zweiwöchigen Ferien-Nachhilfeprogramm. Wie in Korogocho ist auch hier bereits ein Ort entstanden, an dem die Kinder fast jede freie Minute verbringen. In Korogocho hat das Team zudem ein Diskussionsformat eingeführt: Jeden Freitagabend bereiten die Kinder ein Thema vor und tauschen Argumente aus – ein Format, das Sprache, differenziertes Denken und Selbstbewusstsein fördert und viel Spaß bringt.</p>
+- type: bild_gross
+  notiz: Fassade der Mathare Community Library
+  bild: bilder/bib-ma-fassade.jpg
+  alt: Kinder und Jugendliche vor der Mathare Community Library mit aufgemaltem Schriftzug und Öffnungszeiten
+  unterschrift: Die Mathare Community Library – Öffnungszeiten direkt an die Wand gemalt.
 - type: bildreihe
   notiz: '3 Bilder: Mathare: eröffnet am Ostermontag 20…'
   bilder:
@@ -189,6 +200,20 @@ bloecke:
   - bild: bilder/naehen-maureen-tasche.jpg
     alt: Maureen mit einer selbstgenähten Tasche
     unterschrift: Aus den Stoffen entstehen bunte Taschen.
+- type: bildreihe
+  notiz: '3 Bilder: Vom Stoff zur fertigen Tasche.'
+  bilder:
+  - bild: bilder/naehen-buegeln.jpg
+    alt: Hände bügeln einen gemusterten Stoffstreifen
+    unterschrift: Vor dem Nähen wird der Stoff gebügelt.
+  - bild: bilder/naehen-tasche-4one.jpg
+    alt: Maureen mit einer fertigen Stofftasche
+    unterschrift: Maureen mit einer fertigen Tasche.
+    hoch: true
+  - bild: bilder/naehen-tasche-alltag.jpg
+    alt: Linet mit einem Kind, das eine gemusterte Stofftasche trägt
+    unterschrift: Linet – die Taschen im Alltag.
+    hoch: true
 - type: abschnitt
   notiz: ▸ HAUSAUFGABENBETREUUNG
   element: section
@@ -200,6 +225,30 @@ bloecke:
   inhalt: |-
     <h2>Unterstützung beim Lernen</h2>
     <p>Zuhause fehlt oft der Platz, das Licht oder die Ruhe zum Lernen. In unseren Büchereien finden die Kinder beides – und Menschen, die ihnen helfen. Unsere Mentorinnen und Mentoren kommen selbst aus Korogocho und Mathare. In den Schulferien bieten wir zusätzliche Nachhilfeprogramme an.</p>
+- type: abschnitt
+  notiz: ▸ CLEANING UP
+  element: section
+  anker: cleanup
+  stil: background:var(--white);border-top:1px solid var(--sand);border-bottom:1px solid var(--sand)
+  wrap_klasse: wrap prose
+  eyebrow: Cleaning Up
+- type: text
+  notiz: Einmal im Monat gemeinsam aufräumen
+  inhalt: |-
+    <h2>Cleaning Up</h2>
+    <p>Einmal im Monat räumen Kinder, Jugendliche und das Team gemeinsam die Straße vor der Bücherei auf. Mit Reisigbesen, Rechen und Säcken wird gefegt, zusammengeharkt und der Müll eingesammelt und weggebracht. Die Aktion hält den Platz rund um die Bücherei sauber – und ist zugleich ein gemeinsames Zeichen für das eigene Viertel.</p>
+- type: bildreihe
+  notiz: '3 Bilder: Cleaning Up vor der Bücherei.'
+  bilder:
+  - bild: bilder/cleanup-fegen.jpg
+    alt: Junge fegt die Straße mit einem Reisigbesen
+    unterschrift: Mit dem Reisigbesen wird gefegt.
+  - bild: bilder/cleanup-harken.jpg
+    alt: Junge harkt Unrat zusammen
+    unterschrift: Zusammengeharkt wird, was liegen bleibt.
+  - bild: bilder/cleanup-muell.jpg
+    alt: Zwei Jungen tragen eingesammelten Müll weg
+    unterschrift: Eingesammelt und weggebracht – alle machen mit.
 - type: cta
   notiz: Werde Teil dieser Projekte.
   titel: Werde Teil dieser Projekte.

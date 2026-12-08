@@ -23,7 +23,7 @@ bloecke:
     <a class="kidcard" href="#ouma"><div class="kthumb">📷</div><div class="kbody"><b>Familie Ouma</b><span>Fünf Enkelkinder, ein Zuhause bei den Großeltern.</span></div></a>
     <a class="kidcard" href="#velma"><div class="kthumb"><img alt="Velma" src="bilder/velma-portrait.jpg"/></div><div class="kbody"><b>Velma</b><span>Wächst bei ihrer alleinerziehenden Mutter Caroline auf.</span></div></a>
     <a class="kidcard" href="#sarah"><div class="kthumb">📷</div><div class="kbody"><b>Sarah</b><span>Lebt mit acht Geschwistern in einem kleinen Zimmer.</span></div></a>
-    <a class="kidcard" href="#vickstone"><div class="kthumb">📷</div><div class="kbody"><b>Vickstone</b><span>Unser erster Stipendiat – heute an einem Internat.</span></div></a>
+    <a class="kidcard" href="#vickstone"><div class="kthumb"><img alt="Vickstone" src="bilder/vickstone-portrait.jpg"/></div><div class="kbody"><b>Vickstone</b><span>Unser erster Stipendiat – heute an einem Internat.</span></div></a>
     </div>
 - type: abschnitt
   notiz: ▸ DIE KINDER & IHRE FAMILIEN
@@ -109,6 +109,18 @@ bloecke:
   inhalt: |-
     <p>2026 wurde in Kenia erstmals das reformierte Schulsystem umgesetzt: In den letzten drei Schuljahren werden die Jugendlichen interessenspezifisch gefördert und je nach Examensnote und Präferenz einer Schule zugeteilt. Von unseren Kindern waren sechs von einem Schulwechsel betroffen – die Zuteilung kam teils erst in der Woche vor Schulstart, oft an weit entfernte Schulen. Durch viele Telefonate und großes Engagement von Teddy und Joseph hat am Ende alles gut funktioniert.</p>
     <p>Einen Jungen dürfen wir dabei besonders feiern: Vickstone hat im Examen so gut abgeschnitten, dass er ein Stipendium der Regierung erhalten hat und nun ein sehr gutes Internat in Nairobi besucht – unser erster Stipendiat. Zum Schuljahr 2027 werden 27 weitere Kinder die Schule wechseln.</p>
+- type: bildreihe
+  notiz: '3 Bilder: Vickstone, seine Mutter und die Familie'
+  bilder:
+  - bild: bilder/vickstone-portrait.jpg
+    alt: Vickstone
+    unterschrift: Vickstone – unser erster Stipendiat.
+  - bild: bilder/vickstone-familie.jpg
+    alt: Vickstone mit seiner Mutter und seinen Brüdern
+    unterschrift: Vickstone (hinten) mit seiner Mutter und seinen Brüdern.
+  - bild: bilder/mama-vickstone.jpg
+    alt: Vickstones Mutter
+    unterschrift: Vickstones Mutter.
 - type: cta
   notiz: Begleite ein Kind durch seine Schulzeit.
   titel: Begleite ein Kind durch seine Schulzeit.

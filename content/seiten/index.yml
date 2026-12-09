@@ -249,6 +249,11 @@ bloecke:
     unterschrift: Mathare
     lightbox: Die Community Library in Mathare.
     format: wide
+  - bild: bilder/galerie-kinder-peace.jpg
+    alt: Kinder in Korogocho
+    lightbox: Kinder in der Nachbarschaft.
+  - bild: bilder/galerie-junge-portrait.jpg
+    alt: Junge in Korogocho
 - type: abschnitt
   notiz: ▸ HÄUFIGE FRAGEN
   element: section

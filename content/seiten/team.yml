@@ -13,11 +13,22 @@ bloecke:
     wrap_klasse: wrap
     element: section
   - type: bild_gross
-    notiz: Gruppenfoto Team in Kenia – Bild fehlt noch
+    notiz: Team in Kenia – Marion mit Teddy vor Ort
     ueberschrift: Unser Team in Kenia
+    bild: bilder/team-kenia-gruppe.jpg
+    alt: Marion mit Teddy und dem Team vor Ort in Korogocho
   - type: portraits
-    notiz: Freiwillige – Bilder fehlen noch
-    ueberschrift: Unsere Freiwilligen
+    notiz: Team-Porträts (Namen ohne Rollen)
+    ueberschrift: Unser Team
+    personen:
+      - name: Marion
+        bild: bilder/team-marion.jpg
+        alt: Marion
+        fokus: 50% 22%
+      - name: Allan
+        bild: bilder/team-allan.jpg
+        alt: Allan
+        fokus: 50% 22%
   - type: personen
     notiz: Team Deutschland, Teddy · Korogocho, Joseph ·…
     karten:

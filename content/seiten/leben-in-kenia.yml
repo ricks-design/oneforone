@@ -53,6 +53,21 @@ bloecke:
   - bild: bilder/vorort-dach.jpg
     alt: Blick über die Dächer von Korogocho
     unterschrift: Blick über die Dächer von Korogocho.
+- type: html
+  notiz: 'Kleine Überschrift: Szenen aus Mathare'
+  html: <div class="eyebrow" style="margin-top:40px">Szenen aus Mathare</div>
+- type: galerie
+  notiz: 'Masonry: Szenen aus Mathare (ohne Unterschriften)'
+  anker: mathare-szenen
+  bilder:
+  - bild: bilder/vorort-mathare-gasse.jpg
+    alt: Gasse in Mathare mit Wäscheleinen
+  - bild: bilder/vorort-mathare-daecher1.jpg
+    alt: Blick über die Dächer von Mathare
+  - bild: bilder/vorort-mathare-strasse.jpg
+    alt: Straßenszene in Mathare
+  - bild: bilder/vorort-mathare-daecher2.jpg
+    alt: Wellblechdächer von Mathare
 - type: abschnitt
   notiz: ▸ BILDUNG
   element: section

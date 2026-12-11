@@ -1,5 +1,5 @@
 seitentitel: Datenschutz | One for One
-beschreibung: Datenschutzerklärung von One for One e.V. (Entwurf).
+beschreibung: Datenschutzerklärung von One for One e.V.
 bloecke:
 - type: seitenkopf
   notiz: Datenschutz­erklärung
@@ -10,17 +10,62 @@ bloecke:
   notiz: ▸ INHALT
   element: section
   wrap_klasse: wrap prose
-- type: html
-  notiz: 'Infobox: ⚠️ Platzhalter – juristische Prüfung…'
-  html: <div class="infobox" style="max-width:none"><h4>⚠️ Platzhalter – juristische Prüfung erforderlich</h4><p>Dieser Entwurf ersetzt keine Rechtsberatung. Da die Seite externe Dienste einbindet (Google Maps nach Klick, PayPal, Instagram/WhatsApp-Links), muss eine vollständige, geprüfte Datenschutzerklärung erstellt werden.</p></div>
 - type: text
-  notiz: Verantwortlicher
+  notiz: 1. Verantwortlicher und Überblick
   inhalt: |-
-    <h3>Verantwortlicher</h3>
-    <p>One for One e.V., Salinenstraße 23a, 83278 Traunstein · info@one-for.one</p>
-    <h3>Hosting</h3>
-    <p>Diese Website wird als statische Seite ausgeliefert. Dabei können technisch notwendige Zugriffsdaten (z. B. IP-Adresse, Zeitpunkt) verarbeitet werden.</p>
-    <h3>Eingebundene Dienste</h3>
-    <ul><li><strong>Schriften:</strong> Die Schriften sind auf dieser Website selbst gespeichert; beim Laden werden keine Daten an Google Fonts übertragen.</li><li><strong>Google Maps:</strong> Karten werden erst geladen, wenn sie angeklickt werden. Erst dann werden Daten (u. a. die IP-Adresse) an Google übertragen.</li><li><strong>PayPal:</strong> Bei Nutzung des Spendenbuttons gelten die Datenschutzbestimmungen von PayPal.</li><li><strong>Instagram / WhatsApp:</strong> Es werden lediglich Links gesetzt; beim Anklicken gelten die Bestimmungen der jeweiligen Anbieter.</li></ul>
-    <h3>Deine Rechte</h3>
-    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner personenbezogenen Daten sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
+    <h3>1. Verantwortlicher und Überblick</h3>
+    <p>One for One e.V., vertreten durch den Vorstand<br/>Salinenstraße 23a<br/>83278 Traunstein<br/>E-Mail: info@one-for.one</p>
+    <p>Diese Erklärung gilt für unsere Hauptwebsite, unseren Online-Adventskalender und weitere Aktionsseiten des Vereins, soweit sie auf diese Erklärung verweisen.</p>
+    <p>Wir selbst setzen keine Cookies ein, speichern keine Informationen für Analyse- oder Werbezwecke in deinem Browser und nutzen keine Analyse- oder Tracking-Werkzeuge. Schriften, Bilder und Videos werden grundsätzlich über unsere Hostingdienste bereitgestellt. Einzelne externe Inhalte (Google Maps und Instagram) werden nur nach deiner ausdrücklichen Freigabe geladen. Eine automatisierte Entscheidungsfindung oder Profilbildung durch uns findet nicht statt.</p>
+- type: text
+  notiz: 2. Aufruf der Seiten (Server-Protokolle)
+  inhalt: |-
+    <h3>2. Aufruf der Seiten (Server-Protokolle)</h3>
+    <p>Beim Aufruf unserer Seiten überträgt dein Browser technisch notwendige Daten, insbesondere die IP-Adresse sowie Datum und Uhrzeit des Zugriffs. Die Hostinganbieter speichern Zugriffsdaten in Server-Protokollen, um die Seiten bereitzustellen, technische Fehler zu erkennen und Angriffe abzuwehren (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden bei beiden Anbietern spätestens nach sieben Tagen gelöscht.</p>
+    <p><strong>GitLab Pages:</strong> Unsere Hauptwebsite wird über GitLab Pages bereitgestellt (GitLab B.V., Eduard van Beinumstraat 28, 1077 CZ Amsterdam, Niederlande, und GitLab Inc., USA). GitLab protokolliert nach eigenen Angaben IP-Adressen, Zugriffszeitpunkte und aufgerufene Seiten. GitLab Inc. nimmt nach eigenen Angaben am EU-US Data Privacy Framework teil. Weitere Informationen: <a href="https://about.gitlab.com/privacy/" target="_blank" rel="noopener">Datenschutzerklärung von GitLab</a>.</p>
+    <p><strong>wint.global:</strong> Unsere Aktionsseiten werden bei der wint.global GmbH, In der Steele 35, 40599 Düsseldorf, Deutschland, gehostet (Rechenzentrum in Düsseldorf). Dabei können zusätzlich Angaben zu Browser, Betriebssystem und aufgerufenen Dateien in den Zugriffsprotokollen verarbeitet werden.</p>
+- type: text
+  notiz: 3. Externe Inhalte (Google Maps und Instagram) und Links
+  inhalt: |-
+    <h3>3. Externe Inhalte (Google Maps und Instagram) und Links</h3>
+    <p>Auf unseren Internetseiten können Karten von Google Maps und Beiträge von Instagram eingebunden sein. Diese Inhalte sind zunächst deaktiviert. Erst wenn du bei einem bestimmten Inhalt auf „Inhalt laden“ klickst, stellen wir die Verbindung zum jeweiligen Anbieter her. Vorher werden keine Daten durch diese Einbettung an Google oder Instagram übertragen.</p>
+    <p>Beim Laden des Inhalts erhält der Anbieter technisch erforderliche Daten, insbesondere deine IP-Adresse und gegebenenfalls Informationen zur aufgerufenen Seite und zu deinem Browser. Der Anbieter kann Cookies setzen oder andere Informationen auf deinem Endgerät speichern bzw. auslesen und die Daten gegebenenfalls mit einem bestehenden Nutzerkonto verknüpfen.</p>
+    <p>Unsere Rechtsgrundlage für die durch die Einbindung veranlasste Datenübermittlung ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); soweit ein Zugriff auf Informationen in deinem Endgerät erfolgt, gilt zusätzlich § 25 Abs. 1 TDDDG.</p>
+    <p>Die Freigabe gilt nur für den jeweils ausgewählten Inhalt und den aktuellen Seitenaufruf. Du kannst sie für die Zukunft widerrufen, indem du den Inhalt über „Inhalt ausblenden“ wieder deaktivierst. Nach dem Neuladen der Seite erscheint erneut der Platzhalter. Bereits übermittelte Daten werden durch den Widerruf nicht nachträglich gelöscht.</p>
+    <p>Die Anbieter sind:</p>
+    <ul>
+    <li><strong>Google Maps:</strong> Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland – <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.</li>
+    <li><strong>Instagram:</strong> Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland – <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Datenschutzerklärung von Meta</a>.</li>
+    </ul>
+    <p>Beide Anbieter können Daten auch außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA, verarbeiten. Einzelheiten findest du in ihren Datenschutzhinweisen.</p>
+    <p>Darüber hinaus enthalten unsere Seiten einfache Links zu externen Angeboten, insbesondere zu Instagram, unserem WhatsApp-Kanal, PayPal und gegebenenfalls Google Maps. Bei solchen Links wird die externe Website erst beim Anklicken aufgerufen; dadurch werden die für die Verbindung notwendigen Daten an deren Anbieter übertragen.</p>
+- type: text
+  notiz: 4. Spenden über PayPal und Banküberweisung
+  inhalt: |-
+    <h3>4. Spenden über PayPal und Banküberweisung</h3>
+    <p>Wir nehmen Spenden per Banküberweisung und über PayPal entgegen. Für PayPal-Spenden verlinken wir auf das Angebot des Zahlungsdienstleisters PayPal (Europe) S.à r.l. et Cie, S.C.A.</p>
+    <p>Bei einer PayPal-Spende erhalten wir deinen Namen, deine E-Mail-Adresse und den Spendenbetrag. Bei Banküberweisungen verarbeiten wir die uns übermittelten Buchungsdaten, insbesondere Kontoinhaber, IBAN, Spendenbetrag, Zahlungsdatum und Verwendungszweck.</p>
+    <p>Deine Postanschrift verarbeiten wir, wenn du sie uns mitteilst, beispielsweise zur Ausstellung und Zusendung einer Spendenbescheinigung.</p>
+    <p>Weitere Informationen zur Verarbeitung durch PayPal findest du in der <a href="https://www.paypal.com/de/webapps/mpp/ua/privacy-full" target="_blank" rel="noopener">Datenschutzerklärung von PayPal</a>.</p>
+    <p>Wir verarbeiten diese Angaben zur Zuordnung und Abwicklung der Spende sowie zur Buchführung und, soweit erforderlich, zur Ausstellung von Spendenbescheinigungen (Art. 6 Abs. 1 lit. b und c DSGVO). Spenden- und Buchungsunterlagen bewahren wir entsprechend den gesetzlichen Aufbewahrungsfristen auf.</p>
+    <p>Wenn du uns deine Postanschrift mitteilst, können wir sie außerdem für gelegentliche Dankeskarten zum Jahresende oder Informationen über unsere Vereinsarbeit per Post verwenden. Rechtsgrundlage ist unser berechtigtes Interesse an der Kommunikation mit Unterstützern (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <p>Du kannst dieser Nutzung jederzeit formlos widersprechen, zum Beispiel per E-Mail an info@one-for.one. Danach verwenden wir deine Anschrift nicht mehr für diese Zwecke. Eine Anmeldung zu unserem E-Mail-Newsletter erfolgt dadurch nicht.</p>
+- type: text
+  notiz: 5. E-Mail und Newsletter
+  inhalt: |-
+    <h3>5. E-Mail und Newsletter</h3>
+    <p>Schreibst du uns eine E-Mail, verarbeiten wir deine E-Mail-Adresse, gegebenenfalls deinen Namen und den Inhalt deiner Nachricht, um dein Anliegen zu bearbeiten.</p>
+    <p>Bei Spenden, Patenschaften oder Mitgliedschaft erfolgt dies, soweit erforderlich, nach Art. 6 Abs. 1 lit. b DSGVO; bei allgemeinen Anfragen auf Grundlage unseres berechtigten Interesses an deren Beantwortung nach Art. 6 Abs. 1 lit. f DSGVO.</p>
+    <p>Für die Bereitstellung und Speicherung unserer Vereins-E-Mails nutzen wir die wint.global GmbH, In der Steele 35, 40599 Düsseldorf.</p>
+    <p>Wir löschen deine Daten, sobald sie für den jeweiligen Zweck nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+    <p>Unseren Newsletter verschicken wir per E-Mail an Personen, die ihn ausdrücklich bestellt haben (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO).</p>
+    <p>Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, indem du den Newsletter per E-Mail an info@one-for.one abbestellst. Danach entfernen wir deine Adresse aus dem Verteiler, soweit keine anderweitigen Aufbewahrungspflichten bestehen.</p>
+- type: text
+  notiz: 6. Deine Rechte
+  inhalt: |-
+    <h3>6. Deine Rechte</h3>
+    <p>Du hast nach Maßgabe der gesetzlichen Voraussetzungen das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15–18 und 20 DSGVO).</p>
+    <p>Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt davon unberührt. Schreib uns dafür an info@one-for.one.</p>
+    <p><strong>Widerspruchsrecht:</strong> Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO).</p>
+    <p>Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, beispielsweise beim Bayerischen Landesamt für Datenschutzaufsicht, Promenade 18, 91522 Ansbach.</p>
+    <p style="margin-top:26px;font-size:14px;color:rgba(38,38,28,.6)">Stand: November 2026</p>
